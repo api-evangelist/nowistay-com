@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Nowistay is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://www.nowistay.com
+Nowistay provides a vacation‑rental property management system (PMS) and channel manager that integrates with major booking platforms such as Airbnb, Booking.com, Vrbo, Expedia and Agoda. Its AI‑powered co‑host automates guest communications, pricing, direct‑booking website creation, and team coordination, helping property managers of 10‑100+ units streamline operations, increase revenue, and improve guest satisfaction.
+
+**Areas:** Vacation Rental Software · Channel Manager · AI Guest Messaging · Direct Booking · Dynamic Pricing · Smart Locks
+
+## Nowistay on APIs.io
+
+Everything profiled for Nowistay is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nowistay-com/](https://apis.io/providers/nowistay-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Nowistay Public API](https://apis.io/apis/nowistay-com/nowistay-public-api/) — Public API providing access to properties, calendars, bookings, payments, guests, and related resources.
+- [Nowistay Public API API](https://apis.io/apis/nowistay-com/nowistay-public-api-api/) — REST access to properties, calendars, bookings and payment requests, guests, missions, conversations, private knowledge, welcome guides, upsells and…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PublicBookingCreate](https://apis.io/schemas/nowistay-com/nowistay-com-public-booking-create/)
+- [PublicBookingDetail](https://apis.io/schemas/nowistay-com/nowistay-com-public-booking-detail/)
+- [PublicBookingPatch](https://apis.io/schemas/nowistay-com/nowistay-com-public-booking-patch/)
+- [PublicMission](https://apis.io/schemas/nowistay-com/nowistay-com-public-mission/)
+- [PublicPropertyDetail](https://apis.io/schemas/nowistay-com/nowistay-com-public-property-detail/)
+- [PublicPropertyPatch](https://apis.io/schemas/nowistay-com/nowistay-com-public-property-patch/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nowistay Com Context](https://apis.io/jsonld/nowistay-com/nowistay-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Nowistay API Rules](https://apis.io/rules/nowistay-com/nowistay-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Nowistay Domain Security](https://apis.io/security/nowistay-com/nowistay-com-domain-security/)
+- [Nowistay Vulnerability Disclosure](https://apis.io/security/nowistay-com/nowistay-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Nowistay Plans Pricing](https://apis.io/plans/nowistay-com/nowistay-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.nowistay.com)
+- [Documentation](https://api.nowistay.com/public/docs)
+- [API reference](https://api.nowistay.com/public/openapi.json)
+- [Pricing](https://www.nowistay.com/pricing)
+- [Changelog](https://www.nowistay.com/release-notes)
+- [Blog](https://www.nowistay.com/blog)
+- [Terms of service](https://www.nowistay.com/terms-of-use)
+- [Privacy policy](https://www.nowistay.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 55.9** — strong · rubric 0.30.0 · scored 2026-11-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 60.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 59.1 |
+
+**Agent readiness 35.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nowistay-com/](https://apis.io/providers/nowistay-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Nowistay: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/nowistay-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).

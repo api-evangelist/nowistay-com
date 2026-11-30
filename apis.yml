@@ -1,0 +1,29 @@
+aid: nowistay-com
+name: Nowistay
+description: 'Nowistay is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/nowistay-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-11-30'
+modified: '2026-11-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://www.nowistay.com
+- type: Documentation
+  url: https://api.nowistay.com/public/docs
+x-submission-notes: PMS + channel manager for vacation rentals (Nowistay SAS, France). OpenAPI https://api.nowistay.com/public/openapi.json;
+  OAuth2 25 scopes; webhooks booking.created/updated; MCP https://api.nowistay.com/mcp (registry com.nowistay/mcp);
+  llms.txt.
+x-submission-probe: openapi.json 200 json
